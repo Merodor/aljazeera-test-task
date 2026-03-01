@@ -1,4 +1,5 @@
 node_modules/
-output/
+output/*
+!output/allure-report/
 .env
 .DS_Store
