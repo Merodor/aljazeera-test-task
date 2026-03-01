@@ -1,0 +1,21 @@
+{
+  "name": "codeceptjs-bdd-webdriver",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start:chromedriver": "chromedriver --port=9515",
+    "test": "codeceptjs run --config codecept.conf.js",
+    "test:debug": "npx codeceptjs run --config codecept.conf.js --features --steps --debug",
+    "allure:generate": "allure generate output/allure-results --clean -o output/allure-report",
+    "allure:open": "allure open output/allure-report",
+    "allure": "npm run allure:generate && npm run allure:open",
+    "start": "npm run test && npm run allure"
+  },
+  "devDependencies": {
+    "@codeceptjs/allure-legacy": "^1.0.2",
+    "allure-commandline": "^2.37.0",
+    "codeceptjs": "^3.7.6",
+    "webdriver": "^7.30.2",
+    "webdriverio": "^7.30.2"
+  }
+}
